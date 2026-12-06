@@ -11,6 +11,39 @@
   <link rel="apple-touch-icon" href="assets/img/favicon-192.png">
   <link rel="stylesheet" href="css/base.css?v=20">
   <link rel="stylesheet" href="css/pages.css?v=13">
+  <style>
+    /* Home: restore the overlapping Figma composition on desktop. */
+    @media (min-width: 1024px) {
+      main .home-narrativa.container {
+        width: min(var(--container), 100% - var(--gutter) * 2);
+        display: grid;
+        grid-template-columns: repeat(100, minmax(0, 1fr));
+        gap: 0;
+        align-items: center;
+        padding-top: 48px;
+        padding-bottom: 20px;
+      }
+      main .home-narrativa__text {
+        grid-column: 1 / 40;
+        grid-row: 1;
+        width: 100%;
+        min-width: 0;
+        z-index: 2;
+      }
+      main .home-narrativa__kart {
+        grid-column: 32 / 101;
+        grid-row: 1;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+        position: relative;
+        inset: auto;
+        z-index: 1;
+      }
+      main .home-narrativa__text .title { margin-left: 0; max-width: 100%; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
