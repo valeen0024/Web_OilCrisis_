@@ -47,7 +47,6 @@
         "</div>" +
         '<nav class="site-nav" id="site-nav" aria-label="Navegación principal">' +
           '<ul class="site-nav__list">' + items + "</ul>" +
-          '<p class="site-nav__hint">La página activa se resalta en verde.</p>' +
         "</nav>" +
       "</div>";
 
