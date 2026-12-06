@@ -538,4 +538,8 @@ main .equipo-intro p {max-width:940px;margin:0 auto}
   .home-hero .home-hero__cta {
     top: calc(20.875vw - var(--hero-crop));
   }
+  /* Eliminar texto informativo del menú móvil */
+.site-nav .site-nav__hint {
+    display: none !important;
+}
 }
