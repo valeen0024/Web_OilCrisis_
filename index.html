@@ -46,10 +46,11 @@
     @media (max-width: 1023px) {
       main .home-meta {
         padding-bottom: calc(69vw + 32px);
-        background-image: linear-gradient(to bottom, var(--azul-fondo) 0%, rgba(0,24,56,.85) 18%, rgba(0,24,56,.35) 65%, transparent 100%), url("assets/img/home-meta-bg.jpg");
-        background-size: 100% clamp(100px, 30vw, 230px), 100% auto;
-        background-position: center bottom calc(69vw - clamp(100px, 30vw, 230px)), center bottom;
-        background-repeat: no-repeat;
+        background-color: #001839 !important;
+        background-image: linear-gradient(to bottom, #001839 0%, #001839 2%, rgba(0,24,57,.90) 8%, rgba(0,24,57,.55) 18%, rgba(0,24,57,.12) 32%, transparent 45%), url("assets/img/home-meta-bg.jpg") !important;
+        background-size: 100% 69vw, 100% 69vw !important;
+        background-position: center bottom, center bottom !important;
+        background-repeat: no-repeat !important;
       }
       main .home-meta__avatars { align-items: center; justify-content: center; gap: clamp(12px, 4vw, 24px); }
       main .home-meta__avatars img:first-child,
