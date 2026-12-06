@@ -1,0 +1,5 @@
+(()=>{
+ const meter=document.createElement('div');meter.className='arcade-progress';meter.setAttribute('aria-hidden','true');const fill=document.createElement('i');meter.append(fill);document.querySelector('.site-header')?.append(meter);
+ let pending=false;function update(){const max=document.documentElement.scrollHeight-innerHeight;fill.style.transform=`scaleX(${max>0?Math.max(0,Math.min(1,scrollY/max)):0})`;pending=false}function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);addEventListener('load',schedule);update();
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('arcade-enter');observer.unobserve(e.target)}}},{threshold:.12});document.querySelectorAll('main .block > .title, main .card-green, main .producto__text').forEach(el=>observer.observe(el));}
+})();

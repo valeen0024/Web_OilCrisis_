@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oil Crisis · Desarrollo</title>
+  <meta name="description" content="Cómo pasamos de una idea en papel a un juego jugable: proceso de desarrollo de Oil Crisis.">
+  <meta name="theme-color" content="#99f902">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@700&display=swap">
+  <link rel="stylesheet" href="css/base.css?v=18">
+  <link rel="stylesheet" href="css/pages.css?v=13">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" data-page="desarrollo"></header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="dev-title">
+      <img class="page-hero__bg" src="assets/img/desarrollo-hero.jpg" width="2016" height="937" alt="">
+      <h1 id="dev-title" class="sr-only">Desarrollo</h1>
+      <p class="page-hero__text" style="padding-bottom:28px">Cómo pasamos de una idea en papel a un juego jugable.</p>
+    </section>
+
+    <div class="dev-body">
+      <div class="container">
+
+        <!-- Introducción + video -->
+        <section class="intro" aria-labelledby="intro-title">
+          <figure class="video-figure">
+            <div class="video">
+              <video controls preload="none" playsinline poster="assets/img/desarrollo-video-poster.jpg" aria-label="Video del desarrollo de Oil Crisis (Tarea 3)">
+                <source src="assets/video/video-tarea-3.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video. <a href="assets/video/video-tarea-3.mp4">Descarga el video</a>.
+              </video>
+            </div>
+            <figcaption class="sr-only">Video del desarrollo</figcaption>
+          </figure>
+          <div class="intro__text">
+            <h2 class="title" id="intro-title">
+              <img class="t-img" style="--w:339" src="assets/img/t-introduccion.png" width="339" height="47" alt="Introducción">
+            </h2>
+            <p>Detrás de Oil Crisis existe un proceso de creación, experimentación y mejora continua, donde el diseño, la programación y la creatividad se unen para transformar una idea en una experiencia jugable.</p>
+            <p>Desde los primeros bocetos hasta la versión final, el proyecto evolucionó mediante distintas etapas de conceptualización, prototipado, producción y validación. Las pruebas de usabilidad y la retroalimentación permitieron perfeccionar las mecánicas, la interfaz, los controles y el comportamiento del contrincante, priorizando la experiencia del jugador.</p>
+            <p class="txt-bold txt-lima">Descubre cómo cada decisión creativa y técnica dio forma al universo de Oil Crisis.</p>
+          </div>
+        </section>
+
+        <!-- Conceptualización -->
+        <section class="block block--28" aria-labelledby="concepto-title">
+          <h2 class="title" id="concepto-title">
+            <img class="t-img" style="--w:483" src="assets/img/t-conceptualizacion.png" width="483" height="51" alt="Conceptualización" loading="lazy">
+          </h2>
+          <div class="concepto">
+            <div class="concepto__text">
+              <p>Oil Crisis nace a partir del minijuego homónimo de Mario Party 7 (2005), tomando como punto de partida la gestión del combustible, la evasión de obstáculos y la competencia entre pilotos.</p>
+              <p>A partir de esta referencia, se planteó una experiencia arcade con identidad propia, incorporando nuevas decisiones visuales, narrativas y jugables. La escasez de combustible se convirtió en el eje central de la experiencia, donde cada decisión puede determinar el resultado de la carrera.</p>
+              <p>La propuesta visual combina una estética low poly y cartoon, personajes minimalistas sin rostro, vehículos coloridos y escenarios vibrantes, construyendo un universo reconocible que transmite velocidad, diversión y competitividad.</p>
+              <p class="lead">Un juego de carreras arcade con gestión de recursos.</p>
+            </div>
+            <ul class="pilares">
+              <li class="card-green g-card pilar"><h3 class="h-card h-stroke">Competencia Arcade</h3><p class="lines">Partidas dinámicas que ponen a prueba los reflejos y la toma de decisiones.</p></li>
+              <li class="card-green g-card pilar"><h3 class="h-card h-stroke">Gestión de recursos</h3><p class="lines">El combustible como elemento estratégico de supervivencia.</p></li>
+              <li class="card-green g-card pilar"><h3 class="h-card h-stroke">Universo propio</h3><p class="lines">Kromia y sus habitantes dan contexto e identidad a la competencia.</p></li>
+              <li class="card-green g-card pilar"><h3 class="h-card h-stroke">Identidad visual</h3><p class="lines">Estética low poly y cartoon con colores vibrantes y formas reconocibles.</p></li>
+            </ul>
+            <img class="banner" src="assets/img/conceptualizacion-banner.jpg" width="1196" height="143" loading="lazy" alt="Franja con el arte de los karts y la pista de Oil Crisis.">
+          </div>
+        </section>
+
+        <!-- Línea de tiempo -->
+        <section class="block" aria-labelledby="timeline-title" style="gap:36px">
+          <h2 class="title" id="timeline-title">
+            <img class="t-img" style="--w:417" src="assets/img/t-linea-de-tiempo.png" width="417" height="50" alt="Línea de tiempo" loading="lazy">
+          </h2>
+          <div class="timeline__scroll" tabindex="0" aria-label="Línea de tiempo del proyecto (desplazable en móvil)">
+            <div>
+              <img class="timeline__img" src="assets/img/linea-de-tiempo.png" width="1200" height="181" loading="lazy"
+                   alt="Línea de tiempo con las etapas del desarrollo de Oil Crisis, desde la conceptualización hasta la versión final.">
+            </div>
+          </div>
+        </section>
+
+        <!-- Prototipado -->
+        <section class="block block--28" aria-labelledby="proto-title">
+          <h2 class="title" id="proto-title">
+            <img class="t-img" style="--w:331" src="assets/img/t-prototipado.png" width="331" height="34" alt="Prototipado" loading="lazy">
+          </h2>
+          <p>El prototipado de Oil Crisis se desarrolló de manera iterativa en Unity, mediante la construcción de versiones jugables que permitieron experimentar con las mecánicas, validar su funcionamiento y consolidar la experiencia del jugador.</p>
+          <div class="grid grid--2">
+            <article class="card-green g-card fase">
+              <span class="chip chip--navy" style="align-self:flex-start">FASE 2</span>
+              <h3 class="h-card h-card--lg">Prototipo funcional</h3>
+              <div class="fase__imgs">
+                <img src="assets/img/fase2-1.jpg" width="544" height="260" loading="lazy" alt="Fase 2, prototipo funcional: captura 1 de la versión jugable en Unity.">
+                <img src="assets/img/fase2-2.jpg" width="544" height="260" loading="lazy" alt="Fase 2, prototipo funcional: captura 2 de la versión jugable en Unity.">
+                <img src="assets/img/fase2-3.jpg" width="544" height="260" loading="lazy" alt="Fase 2, prototipo funcional: captura 3 de la versión jugable en Unity.">
+              </div>
+              <p class="lines">En esta etapa se materializó el concepto del videojuego mediante la implementación de las mecánicas principales: conducción, cambio de carril, gestión de combustible, colisiones y competencia contra la CPU. Esta versión permitió explorar y validar la dinámica de carrera.</p>
+            </article>
+            <article class="card-green g-card fase">
+              <span class="chip chip--navy" style="align-self:flex-start">FASE 3</span>
+              <h3 class="h-card h-card--lg">Consolidación de la experiencia jugable</h3>
+              <div class="fase__imgs">
+                <img src="assets/img/fase3-1.jpg" width="544" height="260" loading="lazy" alt="Fase 3, demo jugable: captura 1.">
+                <img src="assets/img/fase3-2.jpg" width="544" height="260" loading="lazy" alt="Fase 3, demo jugable: captura 2.">
+                <img src="assets/img/fase3-3.jpg" width="544" height="260" loading="lazy" alt="Fase 3, demo jugable: captura 3.">
+              </div>
+              <p class="lines">Esta etapa se enfocó en integrar los sistemas de juego, estructurar la navegación entre pantallas, incorporar tutoriales interactivos y perfeccionar las interacciones con los obstáculos. Las pruebas de usabilidad orientaron la consolidación de la demo jugable.</p>
+            </article>
+          </div>
+          <div class="flujo">
+            <h3 class="h-card h-card--lg">Flujo de pantallas · Fase 3</h3>
+            <ol class="flujo__steps" aria-label="Orden de escenas">
+              <li class="escena">MainMenu</li><li class="flujo__arrow" aria-hidden="true">→</li>
+              <li class="escena">NameInput</li><li class="flujo__arrow" aria-hidden="true">→</li>
+              <li class="escena">CharacterSelection</li><li class="flujo__arrow" aria-hidden="true">→</li>
+              <li class="escena">Tutorial</li><li class="flujo__arrow" aria-hidden="true">→</li>
+              <li class="escena">Ronda 1</li><li class="flujo__arrow" aria-hidden="true">→</li>
+              <li class="escena">Ronda 2</li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- Del boceto al juego -->
+        <section class="block block--28" aria-labelledby="boceto-title">
+          <h2 class="title" id="boceto-title">
+            <img class="t-img" style="--w:537" src="assets/img/t-del-boceto-al-juego.png" width="537" height="34" alt="Del boceto al juego" loading="lazy">
+          </h2>
+          <ul class="grid grid--3">
+            <li class="boceto-card"><img src="assets/img/boceto.jpg" width="344" height="240" loading="lazy" alt="Boceto a lápiz de los personajes y karts."><h3>Boceto</h3></li>
+            <li class="boceto-card"><img src="assets/img/arte-final.jpg" width="344" height="240" loading="lazy" alt="Arte final a color de los personajes y karts."><h3>Arte final</h3></li>
+            <li class="boceto-card"><img src="assets/img/en-el-juego.jpg" width="344" height="240" loading="lazy" alt="Los personajes y karts dentro del juego."><h3>En el juego</h3></li>
+          </ul>
+        </section>
+
+        <!-- Evolución del juego -->
+        <section class="block block--28" aria-labelledby="evo-title">
+          <div class="block" style="gap:8px">
+            <h2 class="title" id="evo-title">
+              <img class="t-img" style="--w:538" src="assets/img/t-evolucion-del-juego.png" width="538" height="49" alt="Evolución del juego" loading="lazy">
+            </h2>
+            <p class="lead">Personajes, vehículos, escenarios e interfaz: antes y después.</p>
+          </div>
+          <article class="card-blue evo">
+            <div class="evo__text"><h3>Personajes y vehículos</h3><p>Se pasó de una selección rígida (solo teclado) a un sistema interactivo con ratón, validación de nombres de usuario y una mecánica de «ruleta» para elegir aleatoriamente.</p></div>
+            <div class="evo__ad">
+              <figure class="evo__col"><span class="chip chip--navy">ANTES</span><img src="assets/img/evo-personajes-antes.jpg" width="300" height="170" loading="lazy" alt="Antes: selección de personaje solo con teclado."></figure>
+              <span class="evo__arrow" aria-hidden="true">→</span>
+              <figure class="evo__col evo__col--despues"><span class="chip chip--yellow">DESPUÉS</span><img src="assets/img/evo-personajes-despues.jpg" width="300" height="170" loading="lazy" alt="Después: selección interactiva de personaje con ratón."></figure>
+            </div>
+          </article>
+          <article class="card-blue evo">
+            <div class="evo__text"><h3>Escenarios</h3><p>De una única pista diurna a una estructura de dos rondas. La Ronda 1 mantiene el cielo despejado; la Ronda 2 introduce un atardecer con iluminación direccional cálida y sombras ajustadas para no perder la visibilidad de los obstáculos.</p></div>
+            <div class="evo__ad">
+              <figure class="evo__col"><span class="chip chip--navy">ANTES</span><img src="assets/img/evo-escenarios-antes.jpg" width="300" height="170" loading="lazy" alt="Antes: única pista diurna."></figure>
+              <span class="evo__arrow" aria-hidden="true">→</span>
+              <figure class="evo__col evo__col--despues"><span class="chip chip--yellow">DESPUÉS</span><img src="assets/img/evo-escenarios-despues.jpg" width="300" height="170" loading="lazy" alt="Después: pista de la Ronda 2 al atardecer."></figure>
+            </div>
+          </article>
+          <article class="card-blue evo">
+            <div class="evo__text"><h3>Interfaz (HUD)</h3><p>Se transformó de etiquetas estáticas (J1/J2) a un HUD dinámico que muestra el nombre real del jugador y la etiqueta «CONTRINCANTE».</p></div>
+            <div class="evo__ad">
+              <figure class="evo__col"><span class="chip chip--navy">ANTES</span><img src="assets/img/evo-hud-antes.jpg" width="300" height="170" loading="lazy" alt="Antes: HUD con etiquetas estáticas J1 y J2."></figure>
+              <span class="evo__arrow" aria-hidden="true">→</span>
+              <figure class="evo__col evo__col--despues"><span class="chip chip--yellow">DESPUÉS</span><img src="assets/img/evo-hud-despues.jpg" width="300" height="170" loading="lazy" alt="Después: HUD dinámico con el nombre del jugador y la etiqueta CONTRINCANTE."></figure>
+            </div>
+          </article>
+        </section>
+
+        <!-- Mecánicas y sistemas en Unity -->
+        <section class="block" aria-labelledby="unity-title">
+          <h2 class="title" id="unity-title">
+            <img class="t-img" style="--w:839" src="assets/img/t-mecanicas-en-unity.png" width="839" height="47" alt="Mecánicas y sistemas en Unity" loading="lazy">
+          </h2>
+          <p class="lead">Programación, interacción y lógica del videojuego.</p>
+          <ul class="grid grid--3 sistemas">
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>01 · Control y movimiento</h3></div><ul class="scripts"><li class="script">KartLaneController.cs</li><li class="script">Mathf.MoveTowards</li></ul><p>Controla el avance del kart y el desplazamiento progresivo entre los cuatro carriles.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>02 · Gestión de combustible</h3></div><ul class="scripts"><li class="script">KartFuelSystem.cs</li></ul><p>Administra el consumo de gasolina, la recarga mediante bidones y las penalizaciones por obstáculos.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>03 · Gestión de partida</h3></div><ul class="scripts"><li class="script">GameManager</li></ul><p>Centraliza los estados de la carrera, el inicio, la finalización y el reinicio de la partida.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>04 · Física y colisiones</h3></div><ul class="scripts"><li class="script">KartCollisionIgnorer.cs</li><li class="script">Physics.IgnoreCollision</li></ul><p>Evita empujones entre vehículos y gestiona las penalizaciones y el bloqueo frontal en vallas.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>05 · IA del contrincante</h3></div><ul class="scripts"><li class="script">CPUController.cs</li><li class="script">Physics.BoxCastAll</li></ul><p>Evalúa carriles, detecta peligros visibles, prioriza combustible y administra el propulsor.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>06 · Generación en pista</h3></div><ul class="scripts"><li class="script">Sistema de Spawn</li></ul><p>Distribuye bidones, conos, manchas de aceite y vallas entre los cuatro carriles.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>07 · Sistema de propulsión</h3></div><ul class="scripts"><li class="script">KartLaneController.cs</li><li class="script">CPUController.cs</li></ul><p>Gestiona el impulso temporal, el enfriamiento, los usos disponibles y el consumo adicional.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>08 · Interfaz y datos</h3></div><ul class="scripts"><li class="script">NameInputManager.cs</li><li class="script">UIManager.cs</li></ul><p>Valida el nombre del jugador y comunica información de combustible, distancia y estado de carrera.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>09 · Selección de personaje</h3></div><ul class="scripts"><li class="script">CharacterSelection</li></ul><p>Permite elegir el kart mediante teclado, ratón o selección aleatoria.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>10 · Tutorial interactivo</h3></div><ul class="scripts"><li class="script">TutorialManager.cs</li><li class="script">TutorialOilDetector.cs</li></ul><p>Guía al jugador mediante ejercicios prácticos de movimiento, combustible y obstáculos.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>11 · Progresión de rondas</h3></div><ul class="scripts"><li class="script">Gameplay</li><li class="script">Level2</li></ul><p>Gestiona la transición entre las dos rondas y la presentación de resultados.</p></li>
+            <li class="card-blue sistema"><div class="sistema__head"><span class="badge-cs" aria-hidden="true">C#</span><h3>12 · Audio y configuración</h3></div><ul class="scripts"><li class="script">GlobalButtonSoundManager.cs</li><li class="script">AudioMixer</li></ul><p>Centraliza los efectos sonoros y el control de volumen desde los menús de opciones y pausa.</p></li>
+          </ul>
+        </section>
+
+        <!-- Herramientas -->
+        <section class="block" aria-labelledby="herr-title" style="gap:27px">
+          <div class="block" style="gap:8px">
+            <h2 class="title" id="herr-title">
+              <img class="t-img" style="--w:368" src="assets/img/t-herramientas.png" width="368" height="34" alt="Herramientas" loading="lazy">
+            </h2>
+            <p class="lead">Aplicaciones con las que construimos Oil Crisis.</p>
+          </div>
+          <ul class="logos" aria-label="Logotipos de las herramientas">
+            <li><img class="logo--wide" src="assets/img/logo-unity.png" width="246" height="94" loading="lazy" alt="Unity"></li>
+            <li><img src="assets/img/logo-illustrator.png" width="87" height="83" loading="lazy" alt="Adobe Illustrator"></li>
+            <li><img src="assets/img/logo-photoshop.png" width="94" height="82" loading="lazy" alt="Adobe Photoshop"></li>
+            <li><img src="assets/img/logo-premiere.png" width="91" height="82" loading="lazy" alt="Adobe Premiere Pro"></li>
+            <li><img src="assets/img/logo-vscode.png" width="89" height="89" loading="lazy" alt="Visual Studio Code"></li>
+            <li><img class="logo--wide" src="assets/img/logo-freesound.png" width="283" height="75" loading="lazy" alt="Freesound"></li>
+          
+            <li><img class="logo--wide" src="assets/img/logo-figma.png" width="222" height="68" loading="lazy" alt="Figma"></li>
+            <li><img class="logo--wide" src="assets/img/logo-github.png" width="266" height="81" loading="lazy" alt="GitHub"></li>
+            <li><img class="logo--wide" src="assets/img/logo-clickup.png" width="294" height="77" loading="lazy" alt="ClickUp"></li>
+            <li><img class="logo--wide" src="assets/img/logo-chatgpt.png" width="300" height="76" loading="lazy" alt="ChatGPT"></li>
+          </ul>
+          <ul class="grid grid--5 categorias">
+            <li class="card-blue categoria"><h3>Motor y Programación</h3><p>Unity como motor principal, programación en C# a través de Visual Studio Code y apoyo de ChatGPT para la depuración y documentación técnica.</p></li>
+            <li class="card-blue categoria"><h3>Diseño y Recursos Gráficos</h3><p>Figma para el prototipado UI/UX y diseño de menús, junto con Illustrator y Photoshop para el arte vectorial, sprites y edición de texturas.</p></li>
+            <li class="card-blue categoria"><h3>Audio y Multimedia</h3><p>Freesound para la biblioteca de efectos de sonido del juego y Adobe Premiere Pro para la edición del video de demostración final.</p></li>
+            <li class="card-blue categoria"><h3>Control de Versiones</h3><p>GitHub: gestión de repositorio, creación de ramas (branches), commits descriptivos y fusión (merges) colaborativa.</p></li>
+            <li class="card-blue categoria"><h3>Gestión de Proyecto</h3><p>ClickUp: planificación del cronograma, asignación de roles y seguimiento de los hitos de desarrollo.</p></li>
+          </ul>
+        </section>
+
+        <!-- Pruebas de jugabilidad -->
+        <section class="block block--28" aria-labelledby="pruebas-title">
+          <div class="block" style="gap:8px">
+            <h2 class="title" id="pruebas-title">
+              <img class="t-img" style="--w:600" src="assets/img/t-pruebas-de-jugabilidad.png" width="600" height="34" alt="Pruebas de jugabilidad" loading="lazy">
+            </h2>
+            <p class="lead">Lo que descubrimos al ver jugar a personas reales.</p>
+          </div>
+          <ul class="grid grid--3">
+            <li class="card-blue info-card hallazgo"><span class="dato">6</span><p>participantes de diversos niveles en las pruebas de usabilidad iniciales.</p></li>
+            <li class="card-blue info-card hallazgo"><span class="dato">50%</span><p>de los usuarios intentaba usar el ratón en menús que solo aceptaban teclado.</p></li>
+            <li class="card-blue info-card hallazgo"><span class="dato dato--xs">Mayores</span><p>Los adultos mayores requerían asistencia para entender los controles.</p></li>
+          </ul>
+          <h3 class="h-card h-card--lg">Ajustes realizados</h3>
+          <ul class="grid grid--3">
+            <li class="card-green g-card ajuste"><h4 class="h-card h-stroke">Navegación</h4><p class="lines">Habilitación de selección dual (teclado y mouse) en todos los menús.</p></li>
+            <li class="card-green g-card ajuste"><h4 class="h-card h-stroke">Aprendizaje</h4><p class="lines">Tutorial interactivo paso a paso con reintentos ante fallos, para aprender a esquivar el aceite y usar el turbo.</p></li>
+            <li class="card-green g-card ajuste"><h4 class="h-card h-stroke">Jugabilidad</h4><p class="lines">Se solucionó el empuje físico entre karts, se unificó el audio de los botones y se añadió una pantalla de pausa para no penalizar al jugador.</p></li>
+          </ul>
+        </section>
+
+        <!-- Del prototipo a la versión final -->
+        <section class="block block--28" aria-labelledby="final-title">
+          <h2 class="title" id="final-title">
+            <img class="t-img" style="--w:357" src="assets/img/t-del-prototipo.png" width="357" height="50" alt="Del prototipo a la versión final" loading="lazy">
+          </h2>
+          <p class="dev-final__lead">El prototipado de <b class="txt-xbold">Oil Crisis</b> se desarrolló de manera iterativa en Unity, mediante la construcción de versiones jugables que permitieron experimentar con las mecánicas, validar su funcionamiento y consolidar la experiencia del jugador.</p>
+          <div class="comparativa">
+            <article class="card-blue comp-card">
+              <span class="chip chip--navy">ANTES</span>
+              <h3>Prototipo funcional</h3>
+              <img src="assets/img/proto-1.jpg" width="528" height="260" loading="lazy" alt="Prototipo inicial: captura 1.">
+              <img src="assets/img/proto-2.jpg" width="528" height="260" loading="lazy" alt="Prototipo inicial: captura 2.">
+              <img src="assets/img/proto-3.jpg" width="528" height="260" loading="lazy" alt="Prototipo inicial: captura 3.">
+              <p>En esta etapa se materializó el concepto del videojuego mediante la implementación de las mecánicas principales: conducción, cambio de carril, gestión de combustible, colisiones y competencia contra la CPU. Esta versión permitió explorar y validar la dinámica de carrera.</p>
+            </article>
+            <article class="card-green comp-card">
+              <span class="chip chip--navy">DESPUÉS</span>
+              <h3 class="h-stroke">Consolidación de la experiencia jugable</h3>
+              <img src="assets/img/final-1.jpg" width="528" height="260" loading="lazy" alt="Versión final: captura 1.">
+              <img src="assets/img/final-2.jpg" width="528" height="260" loading="lazy" alt="Versión final: captura 2.">
+              <img src="assets/img/final-3.jpg" width="528" height="260" loading="lazy" alt="Versión final: captura 3.">
+              <p class="lines">Esta etapa se enfocó en integrar los sistemas de juego, estructurar la navegación entre pantallas, incorporar tutoriales interactivos y perfeccionar las interacciones con los obstáculos. Las pruebas de usabilidad orientaron la consolidación de la demo jugable.</p>
+            </article>
+          </div>
+          <a class="btn btn--green" href="juego.html" style="align-self:flex-start;margin-top:12px">
+            <img src="assets/img/lbl-descubre-el-juego.png" width="295" height="25" alt="Descubre el juego" loading="lazy">
+          </a>
+        </section>
+
+        <!-- Paleta y recursos gráficos (carrusel) -->
+        <section class="block block--28" aria-labelledby="paleta-title">
+          <h2 class="title" id="paleta-title">
+            <img class="t-img" style="--w:739" src="assets/img/t-paleta.png" width="739" height="49" alt="Paleta y recursos gráficos" loading="lazy">
+          </h2>
+          <div class="carousel" data-carousel aria-label="Paleta y recursos gráficos">
+            <div class="carousel__viewport">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <ul class="grid paleta-slide">
+                    <li class="swatch" style="background:#0f6dbf"><strong>Azul</strong><code>#0F6DBF</code></li>
+                    <li class="swatch" style="background:#2fbf2a"><strong>Verde</strong><code>#2FBF2A</code></li>
+                    <li class="swatch swatch--dark" style="background:#b2bf4b"><strong>Verde lima</strong><code>#B2BF4B</code></li>
+                    <li class="swatch swatch--dark" style="background:#bfb6b0"><strong>Gris</strong><code>#BFB6B0</code></li>
+                    <li class="swatch" style="background:#bf1515"><strong>Rojo</strong><code>#BF1515</code></li>
+                  </ul>
+                </div>
+                <div class="carousel__slide">
+                  <ul class="grid paleta-slide">
+                    <li class="recurso"><img src="assets/img/recurso-1.jpg" width="221" height="162" loading="lazy" alt="Recurso gráfico en tono azul."></li>
+                    <li class="recurso"><img src="assets/img/recurso-2.jpg" width="221" height="162" loading="lazy" alt="Recurso gráfico en tono verde."></li>
+                    <li class="recurso"><img src="assets/img/recurso-3.jpg" width="221" height="162" loading="lazy" alt="Recurso gráfico en tono verde lima."></li>
+                    <li class="recurso"><img src="assets/img/recurso-4.jpg" width="221" height="162" loading="lazy" alt="Recurso gráfico en tono gris."></li>
+                    <li class="recurso"><img src="assets/img/recurso-5.jpg" width="221" height="162" loading="lazy" alt="Recurso gráfico en tono rojo."></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="paleta__text">Los recursos gráficos empleados integran assets 3D de estilo arcade, efectos visuales para el propulsor y una interfaz gráfica optimizada, asegurando la coherencia estética del entorno de juego.</p>
+        </section>
+
+        <!-- Aprendizajes y resultados -->
+        <section class="block block--28" aria-labelledby="aprend-title">
+          <h2 class="title" id="aprend-title">
+            <img class="t-img" style="--w:718" src="assets/img/t-aprendizajes.png" width="718" height="34" alt="Aprendizajes y resultados" loading="lazy">
+          </h2>
+          <div class="card-green aprendizaje">
+            <blockquote>«Lo que parece obvio para un desarrollador puede ser una barrera para un jugador novato.»</blockquote>
+            <p class="lines">El principal aprendizaje fue la importancia del diseño centrado en el usuario: lo que parece obvio para un desarrollador (como usar las flechas del teclado) puede ser una barrera para un jugador novato. El equipo aprendió a iterar basándose en datos reales (pruebas de usabilidad), a documentar técnicamente cada cambio y a utilizar el control de versiones (GitHub) para colaborar eficientemente.</p>
+          </div>
+          <p class="resultado"><strong>RESULTADO</strong><span>Un videojuego estable, visualmente atractivo, accesible para todas las edades y con una curva de aprendizaje suave gracias al tutorial.</span></p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="js/layout.js?v=4"></script>
+  <script src="js/carousel.js?v=4"></script>
+  <script src="js/main.js?v=4"></script>
+<script src="js/arcade-polish.js?v=16" defer></script>
+</body>
+</html>
