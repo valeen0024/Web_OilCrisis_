@@ -43,6 +43,12 @@
       }
       main .home-narrativa__text .title { margin-left: 0; max-width: 100%; }
     }
+    @media (max-width: 1023px) {
+      main .home-meta { padding-bottom: calc(69vw + 32px); }
+      main .home-meta__avatars { align-items: center; justify-content: center; gap: clamp(12px, 4vw, 24px); }
+      main .home-meta__avatars img:first-child,
+      main .home-meta__avatars img:last-child { width: min(42%, 205px); height: auto; aspect-ratio: 1; object-fit: contain; }
+    }
   </style>
 </head>
 <body>
